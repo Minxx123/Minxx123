@@ -8,7 +8,7 @@
 
 ---
 
-React와 TypeScript로 웹 화면을 만들고, HTML·CSS로 반응형 UI를 구현합니다. JavaScript와 Python으로 브라우저 및 데스크톱 게임을 만들며 상태 관리와 게임 로직도 익히고 있습니다.
+React와 TypeScript로 웹 화면을 만들고, HTML·CSS로 반응형 UI를 구현합니다. Python으로 게임을 만들며 상태 관리와 게임 로직도 익히고 있습니다.
 
 ## 🌐 웹 개발
 
