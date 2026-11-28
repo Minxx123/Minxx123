@@ -48,6 +48,6 @@ React와 TypeScript로 웹 화면을 만들고, HTML·CSS로 반응형 UI를 구
 
 ### [AI-BOARD Prototype ↗](https://github.com/binaryhamin/publishing_project)
 
-`HTML` `CSS` `JavaScript`
+`HTML` `CSS` 
 
 게시글 목록·작성·상세와 AI 대시보드 목업으로 구성된 게시판 프로토타입입니다. 공통 사이드바와 테이블·폼·카드 레이아웃을 구현했습니다.
